@@ -10,7 +10,7 @@ const pelayanan = [
 
 const buatItem = ([slug, judul, deskripsi]) => `
   <li>
-    <a href="/pelayanan/${slug}" class="group flex flex-col md:flex-row md:items-center gap-6 md:gap-12 py-12">
+    <a href="/pages/pelayanan/${slug}" class="group flex flex-col md:flex-row md:items-center gap-6 md:gap-12 py-12">
       <div class="w-full md:w-80 h-48 md:h-[180px] shrink-0 rounded-[var(--radius-md)] bg-dark-elevated overflow-hidden">
         <img
           src="images/${slug}.jpg"
