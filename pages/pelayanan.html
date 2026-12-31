@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pelayanan</title>
+  <link rel="stylesheet" href="../css/variables.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            dark: 'var(--bg-dark)',
+            'dark-elevated': 'var(--bg-dark-elevated)',
+            'dark-border': 'var(--bg-dark-border)',
+            muted: 'var(--text-on-dark-muted)',
+            gold: 'var(--color-gold)',
+            'gold-bright': 'var(--color-gold-bright)',
+          },
+          fontFamily: {
+            sans: 'var(--font-sans)',
+            serif: 'var(--font-serif)',
+          },
+        },
+      },
+    };
+  </script>
+  <script src="../js/pages/pelayanan.js" defer></script>
+</head>
+<body class="min-h-screen [background:var(--gradient-dark-section)] text-white font-sans antialiased">
+  <main class="max-w-[1620px] mx-auto px-5 py-[var(--section-pad-y)]">
+
+    <a href="/" class="inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-sm font-semibold text-neutral-800 bg-[color-mix(in_srgb,var(--color-gold-bright)_80%,transparent)] hover:bg-gold-bright transition">
+      <span aria-hidden="true">←</span> Kembali ke Beranda
+    </a>
+
+    <header class="mt-12 mb-16">
+      <h1 class="font-serif text-[length:var(--text-hero)] leading-tight font-bold">Kami di sini untuk Anda.</h1>
+      <p class="mt-6 max-w-2xl text-lg leading-relaxed text-muted">
+        Pilih layanan yang Anda butuhkan. Kami siap mendampingi dan melayani Anda dalam setiap musim kehidupan.
+      </p>
+    </header>
+
+    <ul id="daftar-pelayanan" class="border-t border-dark-border divide-y divide-dark-border"></ul>
+  </main>
+</body>
+</html>
