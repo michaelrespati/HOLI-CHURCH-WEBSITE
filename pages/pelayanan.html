@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Layanan</title>
+  <title>Pelayanan</title>
   <link rel="stylesheet" href="../css/variables.css">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -26,9 +26,10 @@
       },
     };
   </script>
+  <script src="../js/pages/pelayanan.js" defer></script>
 </head>
 <body class="min-h-screen [background:var(--gradient-dark-section)] text-white font-sans antialiased">
-  <main class="max-w-[var(--container-max)] mx-auto px-5 py-[var(--section-pad-y)]">
+  <main class="max-w-[1620px] mx-auto px-5 py-[var(--section-pad-y)]">
 
     <a href="/" class="inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-sm font-semibold text-neutral-800 bg-[color-mix(in_srgb,var(--color-gold-bright)_80%,transparent)] hover:bg-gold-bright transition">
       <span aria-hidden="true">←</span> Kembali ke Beranda
@@ -41,35 +42,7 @@
       </p>
     </header>
 
-    <ul class="border-t border-dark-border divide-y divide-dark-border">
-
-      <li>
-        <a href="/layanan/doa" class="group flex flex-col md:flex-row md:items-center gap-6 md:gap-10 py-10">
-          <div class="w-full md:w-72 h-48 md:h-40 shrink-0 rounded-[var(--radius-md)] bg-dark-elevated overflow-hidden">
-            <img src="images/doa.jpg" alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition duration-500">
-          </div>
-          <div class="flex-1">
-            <h2 class="text-[length:var(--text-2xl)] font-bold group-hover:text-gold-bright transition">Permohonan Doa</h2>
-            <p class="mt-3 text-muted">Kami rindu berdiri bersama Anda dalam doa. Sampaikan pokok doa Anda kepada tim kami.</p>
-          </div>
-          <span aria-hidden="true" class="grid place-items-center size-14 shrink-0 rounded-[var(--radius-sm)] border border-dark-border text-2xl group-hover:bg-gold group-hover:border-gold group-hover:text-dark transition">→</span>
-        </a>
-      </li>
-
-      <li>
-        <a href="/layanan/baptis" class="group flex flex-col md:flex-row md:items-center gap-6 md:gap-10 py-10">
-          <div class="w-full md:w-72 h-48 md:h-40 shrink-0 rounded-[var(--radius-md)] bg-dark-elevated overflow-hidden">
-            <img src="images/baptis.jpg" alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition duration-500">
-          </div>
-          <div class="flex-1">
-            <h2 class="text-[length:var(--text-2xl)] font-bold group-hover:text-gold-bright transition">Baptis</h2>
-            <p class="mt-3 text-muted">Ambil langkah iman Anda. Pelajari persyaratan dan jadwal baptisan.</p>
-          </div>
-          <span aria-hidden="true" class="grid place-items-center size-14 shrink-0 rounded-[var(--radius-sm)] border border-dark-border text-2xl group-hover:bg-gold group-hover:border-gold group-hover:text-dark transition">→</span>
-        </a>
-      </li>
-
-    </ul>
+    <ul id="daftar-pelayanan" class="border-t border-dark-border divide-y divide-dark-border"></ul>
   </main>
 </body>
 </html>
